@@ -1,0 +1,14 @@
+MyVault project with existing sign-in accounts
+===============================================
+
+This package contains the existing account IDs, names, email addresses, phone numbers, settings, and salted password hashes. Sign in with the same email address and password used on the current MyVault server. Passwords are not stored in plain text, and sessions are not included, so each account must sign in once in the downloaded copy.
+
+For privacy, the package does not include product vault records, receipts, warranty or insurance documents, uploaded files, family invitations, or active sessions. Each account opens with an empty Personal Vault in this copy. Your original local MyVault data remains separate and unchanged.
+
+Keep this ZIP private. The account hashes are sensitive even though they are not the original passwords.
+
+To run the downloaded project:
+1. Extract the ZIP to a folder.
+2. Double-click start-server.bat.
+3. Open the localhost address printed in the server window.
+4. Sign in using an existing account's email and password.

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "2ba4aad7-4bf0-4f4f-80d2-afc5ddc5a268",
+    "name": "TARUN KUMAR",
+    "email": "tarunbansiwal111@gmail.com",
+    "salt": "862bf7369a1e422c0a7714a40a60bcb5",
+    "hash": "bcad129777847456b05fc4ac07d8423469b96d179ea4f1f5eaa541125c5e052eb0b3592464218ce8bbe0727e06dc9bdb9a18e4a13239c6060380501af0f5a70e",
+    "settings": {
+      "currency": "INR",
+      "theme": "light",
+      "warrantyReminders": [
+        30,
+        15,
+        7,
+        0
+      ],
+      "emailNotifications": false
+    },
+    "createdAt": "2026-11-30T11:16:36.715Z"
+  },
+  {
+    "id": "e57c3861-e565-4f44-a9e7-3226e74279f1",
+    "name": "Mayank meena",
+    "email": "mayankmeena894@gmail.com",
+    "salt": "1319b414214941a96ffffd85f0b7df77",
+    "hash": "54d2efd3042aab301f4e31a4d8247fa7ea51a89101a64bb3538fd8a78d693999838cb36f3dfdf93d8a26d3a244022f44cb023f3abf0a3a0eab2ce70f65fb779e",
+    "settings": {
+      "currency": "INR",
+      "theme": "dark",
+      "warrantyReminders": [
+        30,
+        15,
+        7,
+        0
+      ],
+      "emailNotifications": false
+    },
+    "createdAt": "2026-12-01T07:54:59.905Z"
+  },
+  {
+    "id": "728bf2d3-0e1e-4270-86e9-726cf308b8ea",
+    "name": "TARUN KUMAR",
+    "email": "tarunbansiwal123@gmail.com",
+    "salt": "fe9627551207399a24e6d34ce0356484",
+    "hash": "cb3215872e624576f73345caf8bd8cb89d37779bca23642fab4e6982c013eeb4efbdacd2f01eafe3197c28a963013fca21640ae77df1b38f73aebfec6fc21cb1",
+    "settings": {
+      "currency": "INR",
+      "theme": "light",
+      "warrantyReminders": [
+        30,
+        15,
+        7,
+        0
+      ],
+      "emailNotifications": false
+    },
+    "createdAt": "2026-12-01T08:26:59.718Z"
+  },
+  {
+    "id": "552358ea-4b31-40de-8d9f-f84ba0d245cf",
+    "name": "TARUN KUMAR",
+    "email": "parth@gmail.com",
+    "salt": "0f32bb3708580ce249b26f3f24012dfa",
+    "hash": "e4aeb9ee3300e7ea8aec6415193d4b39bc17893f81b045fa86a5e74b2dfef43bb8fa6b60306710f1b1a81809509fa0548b57876996cc81eb2c89fec14139f33a",
+    "passwordHashScheme": "scrypt-v1",
+    "settings": {
+      "currency": "INR",
+      "theme": "light",
+      "warrantyReminders": [
+        30,
+        15,
+        7,
+        0
+      ],
+      "emailNotifications": false
+    },
+    "createdAt": "2026-12-01T13:57:05.841Z"
+  }
+]

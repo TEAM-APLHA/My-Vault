@@ -1,0 +1,13 @@
+{
+  "name": "myvault-local",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MyVault personal product and warranty manager",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
